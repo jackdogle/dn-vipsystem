@@ -84,7 +84,7 @@ const gachaBanners = {
 | :--- | :--- |
 | **Lead Developer** | [Jack Dogle](https://github.com/jack-dogle) |
 | **UX/UI Design** | Darkness Community Design Team |
-| **Security Audit** | Antigravity AI Agent |
+| **Security Audit** | [Jack Dogle](https://github.com/jack-dogle) |
 
 ---
 
