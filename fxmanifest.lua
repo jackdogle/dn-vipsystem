@@ -3,7 +3,7 @@ game 'gta5'
 
 description 'Darkness Community Indonesia - Advanced VIP System'
 version '1.0.0'
-author 'Google AI Studio'
+author 'Jack Dogle'
 
 ui_page 'html/index.html'
 
