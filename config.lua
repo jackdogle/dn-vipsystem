@@ -6,7 +6,7 @@ Config.CurrencyName = "Darkness Coin"
 Config.CurrencyShort = "DC"
 
 -- Discord Webhook untuk Logs
-Config.Webhook = "MASUKKAN_WEBHOOK_ANDA_DISINI"
+Config.Webhook = "https://discord.com/api/webhooks/1492209170278256870/rh3c3ZDjpdd7hJHJgXnzyIvSQ9yW3Pq3rGXujS5HUBz1NipFEMhy5l-NSYu0Gc7cJxeE"
 
 -- Tier VIP & Benefits (Struktur Data)
 Config.VIPTiers = {
